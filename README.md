@@ -34,14 +34,14 @@ I'm a passionate software development enthusiast with hands-on experience in bui
 ## 🚀 Projects
 
 ### 🔐 TAALA — Password Generator & Strength Checker
-> [Live on Vercel](#) · Browser-only, zero server logging, zero external uploads
+> 🔗 [usetaala.vercel.app](https://usetaala.vercel.app/) · Browser-only, zero server logging, zero external uploads
 
 - Customizable passwords (**8–64 chars**) across **4 character sets** (uppercase, lowercase, numbers, symbols)
 - Real-time strength scoring with **4+ tiers** and actionable recommendations based on entropy/pattern checks
 - **Tech:** React.js, Node.js, Tailwind CSS, Framer Motion, Lucide React
 
 ### ⛅ Weather App
-> [Live on Vercel](#) · Powered by OpenWeatherMap API
+> 🔗 [cmwr.vercel.app](https://cmwr.vercel.app/) · Powered by OpenWeatherMap API
 
 - Parses **10 fields** and displays **9 real-time metrics** across 3 components
 - Implements **5+ explicit error branches** (404, 401, network) and empty-input validation
