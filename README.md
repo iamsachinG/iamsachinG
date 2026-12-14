@@ -4,7 +4,7 @@
 
 I'm a passionate software development enthusiast with hands-on experience in building responsive web applications. Skilled in **JavaScript, Python, SQL, React.js, and Node.js**, with solid knowledge of **REST APIs and DBMS**. I'm currently seeking entry-level **Software Developer** or **Full Stack Developer** opportunities.
 
-📍 Mumbai, India &nbsp;|&nbsp; 📧 [guptasachin6299@gmail.com](mailto:guptasachin6299@gmail.com) &nbsp;|&nbsp; 📱 +91 9820882829
+📍 Mumbai, India &nbsp;|&nbsp; 📧 [guptasachin6299@gmail.com](mailto:guptasachin6299@gmail.com) &nbsp;|&nbsp; 
 
 ---
 
