@@ -1,144 +1,88 @@
-# Hi, I'm Sachin Gupta 👋
+# Hi there 👋, I'm Sachin Gupta
 
-### Software Developer | BCA Student | Tech Enthusiast 🇮🇳
+### Software Development Enthusiast | Full Stack & Web Developer
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=iamsachinG&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views" />
-</p>
+I'm a passionate software development enthusiast with hands-on experience in building responsive web applications. Skilled in **JavaScript, Python, SQL, React.js, and Node.js**, with solid knowledge of **REST APIs and DBMS**. I'm currently seeking entry-level **Software Developer** or **Full Stack Developer** opportunities.
 
----
-
-## 🚀 About Me
-
-- 🎓 Pursuing Bachelor of Computer Applications (BCA) at Thakur College of Engineering & Technology, Mumbai.
-- 💻 Interested in software development, automation, and building practical applications.
-- ⚡ Experienced in developing web applications, REST APIs, and browser automation tools.
-- 🤖 Exploring AI-assisted development tools and modern software engineering workflows.
-- 🎯 Focused on building useful products and continuously improving my technical skills.
+📍 Mumbai, India &nbsp;|&nbsp; 📧 [guptasachin6299@gmail.com](mailto:guptasachin6299@gmail.com) &nbsp;|&nbsp; 📱 +91 9820882829
 
 ---
 
-## 🛠️ Technical Skills
+## 🛠️ Tech Stack
 
-**Languages & Web Technologies**
-
-`Python` `JavaScript` `C#` `.NET` `SQL` `HTML` `CSS`
-
-**Frontend Development**
-
-`React.js` `Tailwind CSS` `Bootstrap` `Vite`
-
-**Backend Development**
-
-`Node.js` `Express.js` `REST APIs` `Microservices`
-
-**Databases**
-
-`MongoDB` `Mongoose` `SQL` `DBMS`
-
-**Developer Tools**
-
-`Git` `GitHub` `Vercel` `npm` `Selenium`
-
-**Development Concepts**
-
-`OOP` `SDLC` `CI/CD` `API Integration`
-
-**AI Development Tools**
-
-`OpenAI Codex` `Claude Code` `Antigravity`
-
-**IDEs**
-
-`Visual Studio` `Eclipse`
+**Languages:** JavaScript, Python, SQL, HTML, CSS  
+**Frameworks & Libraries:** React.js, Node.js, Tailwind CSS, Express, Framer Motion, Lucide React  
+**Databases:** DBMS, SQL  
+**Tools & Platforms:** Git, GitHub, Vite, Vercel, ESLint, AWS (Cloud 101)  
+**Soft Skills:** Research & Content Management, Team Coordination, Documentation
 
 ---
 
-## 💼 Experience
+## 💼 Work Experience
 
-### Research Head, Zephyr 2025
+### Software Development Intern — OrbitAvanya Tech LLP
+- Gained hands-on web development experience using **React.js** and **Tailwind CSS** across **36 routed views** and **4 role-based modules**
+- Developed responsive UIs with **1,913 styled elements** and **574 distinct CSS classes**
+- Assisted in coding and form validation for login, signup, password-reset, and visitor-entry workflows
+- Applied React hooks (`useState`, `useEffect`, `useRef`) and `localStorage` for persistent auth state
+- Maintained **507 Git-tracked files** and **51,438 lines of code** in a Vite-based React project
 
-**Thakur College of Engineering & Technology | Aug 2025 – Oct 2025**
-
-- Managed research and content for 20+ events at TCET's annual technical festival.
-- Established data collection standards adopted by five coordinating teams.
-- Designed and maintained structured JSON schemas for event listings, including titles, pricing, registration metadata, and media fields.
-- Integrated structured event data directly into the festival's production website.
+**Tech:** React.js, Node.js, Tailwind CSS
 
 ---
 
-## 🚀 Featured Projects
+## 🚀 Projects
 
-### 1. YouTubeUnsubscriber
+### 🔐 TAALA — Password Generator & Strength Checker
+> [Live on Vercel](#) · Browser-only, zero server logging, zero external uploads
 
-A lightweight JavaScript automation tool for bulk-unsubscribing from YouTube channels.
+- Customizable passwords (**8–64 chars**) across **4 character sets** (uppercase, lowercase, numbers, symbols)
+- Real-time strength scoring with **4+ tiers** and actionable recommendations based on entropy/pattern checks
+- **Tech:** React.js, Node.js, Tailwind CSS, Framer Motion, Lucide React
 
-- Automates the unsubscribe workflow directly in the browser.
-- Detects subscription buttons, opens channel menus, and confirms unsubscribe actions.
-- Works directly through browser Developer Tools without installation or external dependencies.
-- Published as an open-source utility under the GPL-3.0 license.
+### ⛅ Weather App
+> [Live on Vercel](#) · Powered by OpenWeatherMap API
 
-**Tech:** `JavaScript` `DOM Automation`
-
-### 2. Username Availability
-
-A full-stack username availability and registration service.
-
-- Implemented real-time username availability checks.
-- Added username normalization and input validation.
-- Handled duplicate registrations with HTTP 409 conflict responses.
-- Deployed the frontend and API on Vercel.
-- Used MongoDB Atlas for persistent cloud data storage.
-
-**Tech:** `Node.js` `Express.js` `MongoDB` `Mongoose` `Vercel`
-
-### 3. Weather App
-
-A responsive weather application that displays real-time weather information.
-
-- Fetches weather data using the OpenWeatherMap API.
-- Allows users to search for weather conditions by city.
-- Displays current temperature and weather conditions.
-- Handles invalid city names and failed API requests.
-- Provides a clean, responsive user interface.
-
-**Tech:** `JavaScript` `HTML` `CSS` `OpenWeatherMap API`
+- Parses **10 fields** and displays **9 real-time metrics** across 3 components
+- Implements **5+ explicit error branches** (404, 401, network) and empty-input validation
+- **Tech:** React.js, Tailwind CSS, ESLint, OpenWeather API, Express, Node.js
 
 ---
 
 ## 🎓 Education
 
 **Thakur College of Engineering & Technology (TCET)**  
-Mumbai, Maharashtra, India
+*Bachelor of Computer Applications (BCA)* — Oct 2024 – May 2027  
+**CGPA:** 8.18
 
-Bachelor of Computer Applications (BCA)  
-**CGPA:** 8.18/10  
-**Expected Graduation:** May 2027
+**Research Head | Zephyr 2025**
+- Managed the research and content lifecycle for **20+ events** in TCET's annual technical fest
+- Established data collection standards adopted by **5 coordinating teams**
+- Designed and maintained structured **JSON schemas** for event listings integrated into the fest's production website
 
 ---
 
 ## 📜 Certifications
 
-- **React Crash Course: From Zero to Hero** | Udemy
+- ✅ **React Crash Course** — Verified Completion Certificate, Udemy
+- ✅ **AWS Educate Introduction to Cloud 101** — Training Badge
 
 ---
 
-## 🌐 Connect With Me
+## 📊 GitHub Stats
 
-<p align="left">
-  <a href="https://github.com/iamsachinG">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  </a>
-  <a href="https://linkedin.com/in/iamsaching">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="https://mail.google.com/mail/?view=cm&fs=1&to=guptasachin6299@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-</p>
+![Sachin's GitHub Stats](https://github-readme-stats.vercel.app/api?username=iamsachinG&show_icons=true&theme=radical)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=iamsachinG&layout=compact&theme=radical)
 
 ---
 
-<p align="center">
-  <i>Building projects, solving problems, and learning something new every day.</i>
-</p>
+## 🤝 Let's Connect
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=flat&logo=linkedin)](https://linkedin.com/in/your-linkedin)
+[![GitHub](https://img.shields.io/badge/GitHub-iamsachinG-black?style=flat&logo=github)](https://github.com/iamsachinG)
+[![Email](https://img.shields.io/badge/Email-guptasachin6299@gmail.com-red?style=flat&logo=gmail)](mailto:guptasachin6299@gmail.com)
+
+---
+
+⭐️ *"Building clean, responsive, and user-focused web experiences — one line of code at a time."*
